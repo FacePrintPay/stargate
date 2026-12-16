@@ -51,3 +51,6 @@ settings.xml
 # JENV
 .java-version
 .vercel
+node_modules/
+*.bak
+__pycache__/
